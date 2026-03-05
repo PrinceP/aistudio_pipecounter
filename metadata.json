@@ -1,0 +1,8 @@
+{
+  "name": "PipeCount AR",
+  "description": "AI-powered pipe counting application with AR overlay and feedback capabilities.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
